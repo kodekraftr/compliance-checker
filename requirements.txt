@@ -1,0 +1,8 @@
+langchain
+langgraph
+langsmith
+langchain-core
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+python-dotenv
